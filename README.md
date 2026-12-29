@@ -1,4 +1,4 @@
-# ![Zenith for Scoop](assets/header.webp)
+# ![Zenith for Scoop](https://raw.githubusercontent.com/tonieninja/zenith-media/main/assets/scoop.webp)
 
 [Zenith](https://github.com/tonieninja/zenith-player) is a desktop player for YouTube Music. With [Scoop](https://scoop.sh):
 
